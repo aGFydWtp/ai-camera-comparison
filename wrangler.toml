@@ -1,0 +1,7 @@
+name = "exposure-overlay"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+routes = [
+  { pattern = "ai-camera-assistant.hr20k.com", custom_domain = true }
+]
